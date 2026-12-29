@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="342" viewBox="0 0 1000 342" role="img" aria-labelledby="t d">
+<title id="t">先运行 AI4S.exe，再把 edge 文件夹加载到 Edge</title>
+<desc id="d">解压目录中包括 AI4S.exe、edge 和 runtime。首次运行后在浏览器扩展页打开开发人员模式，加载整个 edge 文件夹。</desc>
+
+<rect width="1000" height="342" rx="18" fill="#eff4f8"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#1b3653">
+<rect x="23" y="22" width="418" height="298" rx="12" fill="#fff"/>
+<text x="54" y="67" font-size="23" font-weight="bold">1　解压后先运行程序</text>
+<path stroke="#dce5ee" d="M53 87H410"/>
+<rect x="56" y="106" width="42" height="39" rx="9" fill="#184e97"/>
+<text x="77" y="133" text-anchor="middle" font-weight="bold" fill="#fff">AI</text>
+<text x="119" y="133" font-weight="600">AI4S.exe</text><text x="297" y="133" fill="#33699b">双击启动</text>
+<rect x="42" y="161" width="381" height="62" rx="9" fill="#e4f6f1" stroke="#9ed9c9"/>
+<g transform="translate(55,174)"><path d="M0 5a4 4 0 0 1 4-4h10l6 5h18a4 4 0 0 1 4 4v19a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4z" fill="#D99823"/><rect y="9" width="42" height="24" rx="4" fill="#FFC85A"/></g>
+<text x="119" y="199" font-weight="bold" fill="#096953">edge</text><text x="285" y="199" fill="#096953">选这个目录</text>
+<g transform="translate(55,244)"><path d="M0 5a4 4 0 0 1 4-4h10l6 5h18a4 4 0 0 1 4 4v19a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4z" fill="#D99823"/><rect y="9" width="42" height="24" rx="4" fill="#FFC85A"/></g><text x="119" y="269">runtime</text><text x="297" y="269" fill="#576d82">保留原位</text>
+<rect x="474" y="22" width="503" height="298" rx="12" fill="white"/>
+<text x="506" y="67" font-size="23" font-weight="bold">2　在 Edge 中加载扩展</text>
+<rect x="506" y="92" width="439" height="44" rx="22" fill="#eff4f8"/>
+<text x="528" y="121" font-family="Consolas, monospace">edge://extensions/</text>
+<text x="530" y="188">开发人员模式</text>
+<rect x="867" y="165" width="55" height="29" rx="15" fill="#1167be"/><circle cx="907" cy="179.5" r="11" fill="#fff"/>
+<rect x="528" y="221" width="249" height="52" rx="7" fill="#125baf"/>
+<text x="652" y="255" text-anchor="middle" fill="#fff" font-weight="600">加载解压缩的扩展</text>
+<path d="M425 191H458V248H514m-11-10 11 10-11 10" fill="none" stroke="#13836b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

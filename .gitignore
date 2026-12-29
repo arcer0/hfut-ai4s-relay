@@ -1,0 +1,24 @@
+# Build products, dependencies and per-computer pairing secrets
+/dist/
+/build/
+/out/
+node_modules/
+pair.js
+*.exe
+*.msi
+*.zip
+*.dll
+*.pdb
+*.db*
+*.log
+*.pem
+*.key
+.env*
+settings.json
+models.json
+extension-id.txt
+.vs/
+.vscode/
+*.user
+Thumbs.db
+.DS_Store

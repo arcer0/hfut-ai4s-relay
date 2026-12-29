@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "HFUT AI4S 本机中转",
+  "version": "1.0.0",
+  "permissions": ["alarms"],
+  "description": "通过 Edge 后台连接本机中转，使用当前学校 WebVPN 会话。连接状态由桌面托盘显示。",
+  "host_permissions": ["https://webvpn.hfut.edu.cn/*"],
+  "background": {"service_worker":"open.js"},
+  "action": {"default_title":"重新连接 AI4S 本机中转"},
+  "content_security_policy": {"extension_pages":"script-src 'self'; object-src 'none'; connect-src https://webvpn.hfut.edu.cn ws://127.0.0.1:18791"}
+}

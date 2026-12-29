@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="328" viewBox="0 0 1000 328" role="img" aria-labelledby="t d">
+<title id="t">在客户端填写模型接口的示意图</title><desc id="d">协议为 Chat Completions，地址以斜杠 v1 结尾。密钥由学校生成，模型 ID 与平台一致。</desc>
+<rect width="1000" height="328" rx="18" fill="#eff4f8"/>
+<rect x="23" y="22" width="954" height="284" rx="12" fill="#fff"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20" fill="#1b3653">
+<g fill="#f7f9fc" stroke="#c7d6e5">
+<rect x="189" y="44" width="419" height="48" rx="7"/>
+<rect x="189" y="107" width="419" height="48" rx="7" fill="#e4f6f1" stroke="#83c8ba"/>
+<rect x="189" y="170" width="419" height="48" rx="7"/>
+<rect x="189" y="233" width="419" height="48" rx="7"/>
+</g>
+<g font-weight="600"><text x="57" y="75">接口协议</text><text x="57" y="138">Base URL</text><text x="57" y="201">API Key</text><text x="57" y="264">模型 ID</text></g>
+<text x="207" y="75">Chat Completions</text>
+<path d="M572 65l7 7 7-7" fill="none" stroke="#43607b" stroke-width="2"/>
+<g font-family="Consolas, monospace"><text x="207" y="138" fill="#075f50">http://127.0.0.1:18791/v1</text>
+<text x="207" y="264">DeepSeek-V4.1-Flash</text></g>
+<text x="207" y="201" letter-spacing="4">••••••••••••</text>
+<g fill="#4c647c" font-size="19">
+<text x="644" y="75">选择聊天补全接口</text>
+<text x="644" y="138" fill="#076953">从托盘菜单复制，保留 /v1</text>
+<text x="644" y="201">填写本人在学校平台生成的密钥</text>
+<text x="644" y="264">从已授权模型中选择一个</text>
+</g></g></svg>
